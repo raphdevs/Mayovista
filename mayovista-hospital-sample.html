@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mayovista Hospital in Meru. Outpatient, inpatient, orthopaedic, surgical, specialist clinics and maternity services.">
+<title>Mayovista Hospital | Caring for Your Health</title>
+<style>
+:root{--navy:#12345a;--blue:#1685a8;--teal:#25b8ad;--mint:#eaf8f6;--ink:#1c2c3d;--muted:#68798a;--paper:#f5f9fc;--line:#e2ebf0;--shadow:0 18px 50px rgba(18,52,90,.10)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6}a{text-decoration:none;color:inherit}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+.top{background:var(--navy);color:#eaf6ff;font-size:13px;padding:9px 0}.top .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 3px 18px #12345a0d}.nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--navy);font-weight:900;font-size:19px}.logo{width:43px;height:43px;border-radius:50%;border:3px solid var(--teal);display:grid;place-items:center;color:var(--blue);font-size:24px}.brand small{display:block;font-size:9px;letter-spacing:2px;color:var(--teal)}
+.links{display:flex;gap:25px;font-size:14px;font-weight:700;color:#4b6074}.links a:hover{color:var(--teal)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:11px;background:var(--teal);color:#fff;font-weight:800;font-size:14px;transition:.2s}.btn:hover{transform:translateY(-2px)}.btn.alt{background:var(--navy)}
+.hero{background:radial-gradient(circle at 83% 25%,#c9f0e9 0,transparent 28%),linear-gradient(115deg,#f0fbf9,#f3f8fd 65%,#e8f3fb)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:45px;padding:76px 0 82px}
+.tag{display:inline-block;padding:7px 13px;border-radius:30px;background:#dcf5ef;color:#16877f;border:1px solid #c6ebe4;text-transform:uppercase;letter-spacing:1px;font-size:11px;font-weight:900}
+h1{font-size:clamp(40px,5vw,64px);line-height:1.06;letter-spacing:-2.5px;color:var(--navy);margin:20px 0}h1 span{color:var(--teal)}.hero p{font-size:17px;color:var(--muted);max-width:550px;margin-bottom:26px}.actions{display:flex;gap:12px;flex-wrap:wrap}
+.visual{min-height:370px;display:grid;place-items:center;position:relative}.visual-card{width:min(450px,100%);height:350px;border-radius:32px;background:linear-gradient(145deg,#d8f3ed,#f7fcff 60%,#dceefa);box-shadow:var(--shadow);display:grid;place-items:center;position:relative;overflow:hidden}
+.visual-card:before,.visual-card:after{content:"";position:absolute;border-radius:50%;background:#fff9}.visual-card:before{width:260px;height:260px;top:-90px;right:-50px}.visual-card:after{width:180px;height:180px;bottom:-70px;left:-40px}
+.cross{position:relative;z-index:1;width:170px;height:170px;border-radius:50%;background:#fff;box-shadow:0 15px 40px #12345a18;display:grid;place-items:center;color:var(--teal);font-size:110px;font-weight:300;line-height:1}
+.float{position:absolute;z-index:2;background:#fff;padding:12px 16px;border-radius:13px;box-shadow:var(--shadow);font-size:13px;font-weight:800;color:var(--navy)}.float.one{top:30px;left:0}.float.two{right:-4px;bottom:30px}
+.section{padding:76px 0}.head{text-align:center;max-width:680px;margin:0 auto 40px}.kicker{color:#168f86;font-size:12px;font-weight:900;letter-spacing:1.5px;text-transform:uppercase}h2{font-size:clamp(29px,3.5vw,42px);line-height:1.15;color:var(--navy);margin:10px 0}.head p{color:var(--muted)}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{padding:25px;border:1px solid var(--line);border-radius:18px;background:#fff;transition:.2s}.service:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.ico{width:48px;height:48px;border-radius:14px;background:var(--mint);display:grid;place-items:center;font-size:23px;margin-bottom:15px}.service h3{color:var(--navy);font-size:18px;margin-bottom:7px}.service p{font-size:14px;color:var(--muted)}
+.about{background:var(--paper)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.about-panel{background:linear-gradient(145deg,#dff5f0,#eaf3fb);border-radius:24px;min-height:300px;display:grid;place-items:center;padding:30px}.about-mark{width:190px;height:190px;border:8px solid #fff;border-radius:50%;display:grid;place-items:center;color:var(--blue);font-size:78px;box-shadow:var(--shadow);background:#ffffffa8}.about-copy p{color:var(--muted);margin:13px 0}.points{display:grid;gap:12px;margin-top:20px}.points span:before{content:"✓";color:var(--teal);font-weight:900;margin-right:10px}
+.cta{background:var(--navy);color:#fff;padding:58px 0}.cta-inner{display:flex;align-items:center;justify-content:space-between;gap:25px}.cta h2{color:#fff;margin:0 0 8px}.cta p{color:#c9d9e8}
+.contact{background:#f5f9fc}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.contact-copy p{color:var(--muted);margin:12px 0 22px}.contact-card{background:#fff;padding:28px;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow)}.contact-card h3{color:var(--navy);margin-bottom:12px}
+.contact-row{display:flex;align-items:center;gap:13px;padding:14px 0;border-bottom:1px solid var(--line)}.contact-row:last-of-type{border:0}.contact-icon{width:42px;height:42px;border-radius:12px;background:var(--mint);display:grid;place-items:center;font-size:19px}.contact-row b{display:block;color:var(--navy);font-size:14px}.contact-row small{color:var(--muted)}.contact-card .btn{width:100%;margin-top:18px}
+footer{background:#0b2039;color:#d5e1eb;padding:28px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.foot strong{color:#fff}.note{font-size:11px;color:#9bb0c3;margin-top:5px}
+@media(max-width:850px){.links{display:none}.hero-grid{grid-template-columns:1fr;padding:58px 0}.services{grid-template-columns:repeat(2,1fr)}.about-grid,.contact-grid{grid-template-columns:1fr}.cta-inner{align-items:flex-start;flex-direction:column}}
+@media(max-width:520px){.wrap{width:calc(100% - 30px)}.top .wrap{justify-content:center;text-align:center}.nav{min-height:68px}.brand{font-size:15px}.nav>.btn{padding:10px 12px;font-size:11px}.hero h1{letter-spacing:-1.5px}.hero p{font-size:15px}.visual{min-height:290px}.visual-card{height:270px}.cross{width:135px;height:135px;font-size:85px}.float.one{top:10px}.float.two{right:0;bottom:12px}.section{padding:56px 0}.services{grid-template-columns:1fr}.cta{padding:45px 0}}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><span>Mayovista Hospital · Meru</span><span>Consultations: 0704 119 632 / 0703 787 564</span></div></div>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="logo">+</span><span>MAYOVISTA HOSPITAL<small>CARING FOR YOUR HEALTH</small></span></a>
+<nav class="links"><a href="#home">Home</a><a href="#services">Our Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="https://wa.me/254704119632?text=Hello%20Mayovista%20Hospital%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">Book / Enquire ↗</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid"><div>
+<span class="tag">Your health matters</span><h1>Compassionate care. <span>Closer to you.</span></h1>
+<p>Welcome to Mayovista Hospital. Connect with our team about outpatient and inpatient care, orthopaedic services, surgery, specialist clinics and maternity services.</p>
+<div class="actions"><a class="btn" href="#services">Explore Our Services ↓</a><a class="btn alt" href="https://wa.me/254704119632?text=Hello%20Mayovista%20Hospital%2C%20I%20would%20like%20to%20enquire%20about%20a%20consultation." target="_blank" rel="noopener">Contact the Hospital</a></div>
+</div><div class="visual"><div class="float one">♥ Patient-focused care</div><div class="visual-card"><div class="cross">+</div></div><div class="float two">Mayovista Hospital · Meru</div></div></div></section>
+<section class="section" id="services"><div class="wrap"><div class="head"><span class="kicker">Our services</span><h2>Healthcare services for your needs</h2><p>Explore the services listed by Mayovista Hospital. Contact the hospital directly for clinic schedules, availability and further details.</p></div>
+<div class="services">
+<article class="service"><div class="ico">🩺</div><h3>Outpatient Care</h3><p>Consultations and care for patients who do not require hospital admission.</p></article>
+<article class="service"><div class="ico">🏥</div><h3>Inpatient Care</h3><p>Hospital care and support for patients who need admission.</p></article>
+<article class="service"><div class="ico">🦴</div><h3>Orthopaedic Care</h3><p>Orthopaedic consultations and related care. Ask the team about available clinics.</p></article>
+<article class="service"><div class="ico">⚕️</div><h3>Surgical Services</h3><p>Enquire with the hospital team about surgical consultations and services.</p></article>
+<article class="service"><div class="ico">👩‍⚕️</div><h3>Specialist Clinics</h3><p>Connect with the hospital to enquire about specialist clinic services and schedules.</p></article>
+<article class="service"><div class="ico">🤱</div><h3>Maternity Services</h3><p>Contact Mayovista Hospital for information about maternity care and consultations.</p></article>
+</div></div></section>
+<section class="section about" id="about"><div class="wrap about-grid"><div class="about-panel"><div class="about-mark">+</div></div><div class="about-copy">
+<span class="kicker">About Mayovista</span><h2>Here to support your healthcare journey</h2>
+<p>Mayovista Hospital provides a range of healthcare services, including orthopaedic care, outpatient and inpatient services, surgical services, specialist clinics and maternity services.</p>
+<p>Reach out to the hospital team for information about consultations, services and appointments.</p>
+<div class="points"><span>Outpatient and inpatient services</span><span>Orthopaedic and surgical care</span><span>Specialist clinics and maternity services</span></div>
+</div></div></section>
+<section class="cta"><div class="wrap cta-inner"><div><h2>Need to make an enquiry?</h2><p>Contact Mayovista Hospital to ask about consultations and available services.</p></div><a class="btn" href="https://wa.me/254704119632?text=Hello%20Mayovista%20Hospital%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">Chat on WhatsApp ↗</a></div></section>
+<section class="section contact" id="contact"><div class="wrap contact-grid"><div class="contact-copy"><span class="kicker">Contact us</span><h2>We're one message away</h2><p>For consultations and service enquiries, contact Mayovista Hospital using the numbers below.</p><a class="btn" href="https://wa.me/254704119632" target="_blank" rel="noopener">Start a WhatsApp Chat ↗</a></div>
+<div class="contact-card"><h3>Mayovista Hospital</h3>
+<div class="contact-row"><span class="contact-icon">📞</span><div><b>Consultation line 1</b><small>0704 119 632</small></div></div>
+<div class="contact-row"><span class="contact-icon">📱</span><div><b>Consultation line 2</b><small>0703 787 564</small></div></div>
+<div class="contact-row"><span class="contact-icon">📍</span><div><b>Location</b><small>Meru, Kenya</small></div></div>
+<a class="btn alt" href="https://wa.me/254704119632?text=Hello%20Mayovista%20Hospital%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">Message the Hospital ↗</a>
+<p class="note">Please contact the hospital directly to confirm service availability and appointment details.</p>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>MAYOVISTA HOSPITAL</strong><div class="note">A website concept prepared for demonstration.</div></div><div>© <span id="year"></span> Mayovista Hospital. All rights reserved.</div></div></footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body></html>
